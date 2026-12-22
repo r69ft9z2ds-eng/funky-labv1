@@ -1,4 +1,30 @@
-<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Funky Lab</title><style>body{margin:0;overflow:hidden}button{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:14px 28px;font:600 18px system-ui}</style><body><button id="vr" disabled>VR headset needed</button><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script><script>(()=>{
+<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" {
+  "id": "/",
+  "name": "Funky Lab",
+  "short_name": "Funky Lab",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+} content="width=device-width,initial-scale=1"><title>Funky Lab</title><style>body{margin:0;overflow:hidden}button{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:14px 28px;font:600 18px system-ui}</style><body><button id="vr" disabled>VR headset needed</button><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script><script>(()=>{
 const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z), R=.05;
 const renderer=new THREE.WebGLRenderer({antialias:true});
 renderer.setSize(innerWidth,innerHeight);renderer.xr.enabled=true;document.body.appendChild(renderer.domElement);
